@@ -1,3 +1,4 @@
 # _Jvcki
-This is my first repository
+This is my first repository. 
+
 Auhtor - Sami Al Jacki
